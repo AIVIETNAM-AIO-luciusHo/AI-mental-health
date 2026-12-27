@@ -22,3 +22,6 @@ __pycache__/
 
 CLAUDE.md
 ./claude
+
+# Pilot labeling outputs: the key file unblinds raters
+results/pilot_warning_*
